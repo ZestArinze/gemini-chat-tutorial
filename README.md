@@ -1,6 +1,6 @@
 # 💬 Gemini AI Chat — Next.js + Google GenAI Demo
 
-A simple yet elegant **AI chat interface** built with **Next.js 14**, **Tailwind CSS**, and **Google's Gemini 2.5 Flash** model.  
+A simple yet elegant **AI chat interface** built with **Next.js**, **Tailwind CSS**, and **Google's Gemini 2.5 Flash** model.  
 This project demonstrates how to integrate Gemini's Chat API in a modern React app using serverless API routes.
 
 > 📘 This project was created as part of a hands-on tutorial by **Arinze**, showing how to build a Gemini-powered chat app step-by-step with Next.js.
@@ -20,7 +20,7 @@ This project demonstrates how to integrate Gemini's Chat API in a modern React a
 
 ## 🧰 Tech Stack
 
-- **Framework:** [Next.js 14](https://nextjs.org) (App Router)  
+- **Framework:** [Next.js](https://nextjs.org) (App Router)  
 - **Language:** TypeScript  
 - **Styling:** Tailwind CSS  
 - **Icons:** [Lucide React](https://lucide.dev/)  
