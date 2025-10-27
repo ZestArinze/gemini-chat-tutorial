@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💬 Gemini AI Chat — Next.js + Google GenAI Demo
 
-## Getting Started
+A simple yet elegant **AI chat interface** built with **Next.js 14**, **Tailwind CSS**, and **Google's Gemini 2.5 Flash** model.  
+This project demonstrates how to integrate Gemini's Chat API in a modern React app using serverless API routes.
 
-First, run the development server:
+> 📘 This project was created as part of a hands-on tutorial by **Arinze**, showing how to build a Gemini-powered chat app step-by-step with Next.js.
+
+---
+
+## 🚀 Features
+
+- ⚡ **Next.js App Router** setup with clean `/api/ai/chat` endpoint  
+- 🤖 **Google GenAI SDK** integration (`@google/genai`)  
+- 💬 Persistent chat UI with role-based styling (user/model)  
+- 🌙 **Dark-mode** minimalist design using TailwindCSS  
+- 🧩 TypeScript-first project structure  
+- 🔐 `.env.local.example` included for quick setup
+
+---
+
+## 🧰 Tech Stack
+
+- **Framework:** [Next.js 14](https://nextjs.org) (App Router)  
+- **Language:** TypeScript  
+- **Styling:** Tailwind CSS  
+- **Icons:** [Lucide React](https://lucide.dev/)  
+- **AI SDK:** [@google/genai](https://www.npmjs.com/package/@google/genai)
+
+---
+
+## ⚙️ Setup
+
+Clone the repo and install dependencies:
+
+```bash
+git clone https://github.com/ZestArinze/gemini-chat-tutorial.git
+cd gemini-chat-tutorial
+npm install
+```
+
+### 1. Configure environment variables
+
+Create a `.env.local` file based on the example:
+
+```bash
+cp .env.local.example .env.local
+```
+
+Then open it and set your Gemini API key:
+
+```
+GEMINI_API_KEY=your_google_genai_api_key
+```
+
+> Get your API key from the [Google AI Studio](https://aistudio.google.com/app/apikey).
+
+---
+
+### 2. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the chat app.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🧠 How It Works
 
-## Learn More
+- The chat UI (`app/page.tsx`) sends user messages to  
+  `/api/ai/chat` — a serverless route handler.  
+- The handler uses the Gemini SDK to send messages and return responses.  
+- Chat history is preserved locally in the frontend for a seamless experience.
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/
+├─ api/
+│  └─ ai/
+│     └─ chat/
+│        └─ route.ts    # Gemini API handler
+├─ ai-chat/
+│  └─ page.tsx          # Chat interface
+└─ types/
+   └─ ai.ts             # Shared types
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧾 Example `.env.local.example`
 
-## Deploy on Vercel
+```bash
+# Gemini API key from Google AI Studio
+GEMINI_API_KEY=your_google_genai_api_key
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🧾 License
+
+This project is open-sourced under the [MIT License](LICENSE).
+
+---
+
+## 🌟 About This Tutorial
+
+This repository accompanies a tutorial by **Arinze**, aimed at helping developers quickly learn how to build an AI-powered chat application using **Next.js** and **Google's Gemini 2.5 Flash** model.  
+It's designed to be simple, clean, and easy to extend into your own AI projects.
+
+---
+
+**Author:** [Arinze](https://github.com/ZestArinze)  
+**Built with ❤️ using Next.js + Gemini**
